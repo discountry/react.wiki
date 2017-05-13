@@ -118,5 +118,6 @@
 
 * props
 * state
+* context
 * DOM
 * ref
