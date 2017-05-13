@@ -1,1 +1,3 @@
-Welcome to the react wiki!
+# 目录
+
+* [术语对照表](terminology/)
