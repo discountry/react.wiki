@@ -72,8 +72,51 @@
 
 ***
 
+#### Functional and Class Components
+
+**译文：** 函数定义/类定义组件
+
+***
+
+#### Composition
+
+**译文：** 组合
+
+***
+
+#### Inheritance
+
+**译文：** 继承
+
+***
+
+#### Lifecycle
+
+**译文：** 生命周期
+
+***
+
+#### Handling Events
+
+**译文：** 事件处理
+
+***
+
+#### Conditional Rendering
+
+**译文：** 条件渲染
+
+***
+
+#### Operator
+
+**译文：** 运算符
+
+***
+
 ## 以下特指术语不翻译
 
 * props
 * state
 * DOM
+* ref
