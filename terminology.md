@@ -122,4 +122,4 @@
 * DOM
 * ref
 * fragments
-* protal
+* portal
